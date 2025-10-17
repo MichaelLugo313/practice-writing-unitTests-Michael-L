@@ -1,0 +1,23 @@
+{
+  "name": "practice-writing-unittests-michael-l",
+  "version": "1.0.0",
+  "main": "cart.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MichaelLugo313/practice-writing-unitTests-Michael-L.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MichaelLugo313/practice-writing-unitTests-Michael-L/issues"
+  },
+  "homepage": "https://github.com/MichaelLugo313/practice-writing-unitTests-Michael-L#readme",
+  "description": "",
+  "dependencies": {
+    "jest": "^30.2.0"
+  }
+}
